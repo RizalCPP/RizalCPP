@@ -1,42 +1,47 @@
 <div align="center">
-  <!-- 1. Banner Utama (Atas) -->
-  <img src="./banner.svg?v=3" width="100%" alt="Banner" />
+  <!-- 1. Banner Utama -->
+  <img src="./banner.svg?v=10" width="100%" alt="Banner" />
 
   <br/>
 
-  <!-- 2. Grid Tengah (1 Kartu Besar Kiri + 2 Kartu Kecil Kanan) -->
+  <!-- 2. Grid Tengah -->
   <table>
     <tr>
       <td width="60%" rowspan="2">
-        <img src="./about.svg" width="100%" alt="About Me" />
+        <img src="./about.svg?v=10" width="100%" alt="About Me" />
       </td>
       <td width="40%">
-        <img src="./learning.svg" width="100%" alt="Always Learning" />
+        <img src="./learning.svg?v=10" width="100%" alt="Always Learning" />
       </td>
     </tr>
     <tr>
       <td width="40%">
-        <img src="./craft.svg" width="100%" alt="Craft Matters" />
+        <img src="./craft.svg?v=10" width="100%" alt="Craft Matters" />
       </td>
     </tr>
   </table>
 
   <!-- 3. Kartu Tech Stack -->
-  <img src="https://raw.githubusercontent.com/RizalCPP/RizalCPP/main/stack.svg?v=5" width="100%" alt="Tech Stack" />
+  <img src="./stack.svg?v=10" width="100%" alt="Tech Stack" />
+
+  <br/>
+
+  <!-- 4. Kartu Highlights Biru Muda (Pastikan file stats.svg sudah dibuat) -->
+  <img src="./stats.svg?v=10" width="100%" alt="Current Focus" />
 
   <br/><br/>
 
-  <!-- 4. Tombol Sosial Media (Bawah) -->
+  <!-- 5. Tombol Sosial Media -->
   <a href="https://github.com/RizalCPP">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-0c0d10?style=for-the-badge&logo=github&logoColor=38bdf8" />
   </a>
   <a href="https://x.com/username">
-    <img src="https://img.shields.io/badge/X_/_Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
+    <img src="https://img.shields.io/badge/X_/_Twitter-0c0d10?style=for-the-badge&logo=x&logoColor=38bdf8" />
   </a>
   <a href="https://t.me/username">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+    <img src="https://img.shields.io/badge/Telegram-0c0d10?style=for-the-badge&logo=telegram&logoColor=38bdf8" />
   </a>
   <a href="mailto:email@anda.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-0c0d10?style=for-the-badge&logo=gmail&logoColor=38bdf8" />
   </a>
 </div>
