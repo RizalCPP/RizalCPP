@@ -4,7 +4,7 @@
 
   <br/>
 
-  <!-- 2. Grid Tengah (About Me & Nilai) -->
+  <!-- 2. Grid Tengah -->
   <table>
     <tr>
       <td width="60%" rowspan="2">
@@ -21,28 +21,22 @@
     </tr>
   </table>
 
-  <!-- 3. Koleksi Kartu Pokemon SSS+ sejajar dengan Current Focus & Tech Stack -->
-  <table>
-    <tr>
-      <td width="38%" align="center">
-        <img src="./pokemon-card.svg" width="100%" alt="Rizalmon SSS+ Card" />
-      </td>
-      <td width="62%" align="center">
-        <img src="./stats1.svg?v=10" width="100%" alt="Current Focus" />
-        <br/><br/>
-        <img src="./stack.svg?v=10" width="100%" alt="Tech Stack" />
-      </td>
-    </tr>
-  </table>
+  <!-- 3. Kartu Tech Stack -->
+  <img src="./stack.svg?v=10" width="100%" alt="Tech Stack" />
 
   <br/>
 
-  <!-- 4. Kartu Proyek (Garut Atlas) -->
+  <!-- 4. Kartu Highlights Biru Muda -->
+  <img src="./stats1.svg?v=10" width="100%" alt="Current Focus" />
+
+  <br/>
+
+  <!-- 5. Kartu Proyek dengan Link Deploy -->
   <table>
     <tr>
-      <td width="100%" align="center">
+      <td width="50%">
         <a href="https://garut-atlas.vercel.app" target="_blank">
-          <img src="./project1.svg" width="60%" alt="Project 1" />
+          <img src="./project1.svg" width="100%" alt="Project 1" />
         </a>
       </td>
     </tr>
@@ -50,7 +44,7 @@
   
   <br/>
   
-  <!-- 5. Tombol Sosial Media -->
+  <!-- 6. Tombol Sosial Media -->
   <a href="https://github.com/RizalCPP">
     <img src="https://img.shields.io/badge/GitHub-0c0d10?style=for-the-badge&logo=github&logoColor=38bdf8" />
   </a>
@@ -66,6 +60,11 @@
 
   <br/><br/>
 
-  <!-- 6. Animasi Ular Kontribusi Biru Muda -->
+  <!-- 7. Animasi Ular Kontribusi Biru Muda -->
   <img src="https://raw.githubusercontent.com/RizalCPP/RizalCPP/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+
+  <br/><br/>
+
+  <!-- 8. Kartu Koleksi Pokemon SSS+ -->
+  <img src="./pokemon-card.svg" width="38%" alt="Rizalmon SSS+ Card" />
 </div>
