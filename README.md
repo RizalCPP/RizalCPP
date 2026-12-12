@@ -27,7 +27,7 @@
   <br/>
 
   <!-- 4. Kartu Highlights Biru Muda (Pastikan file stats.svg sudah dibuat) -->
-  <img src="./stats.svg?v=10" width="100%" alt="Current Focus" />
+  <img src="./stats1.svg?v=10" width="100%" alt="Current Focus" />
 
   <br/>
   <!-- 5. Kartu Proyek dengan Link Deploy Masing-Masing -->
