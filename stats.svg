@@ -1,0 +1,99 @@
+<svg width="850" height="190" viewBox="0 0 850 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <radialGradient id="skyGlow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0c0d10" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="skyGlow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#0c0d10" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="textBlueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+
+    
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.15" />
+    </linearGradient>
+
+    <clipPath id="clipStats">
+      <rect width="850" height="190" rx="20" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .title-sm { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11px; font-weight: 600; fill: #7dd3fc; letter-spacing: 3px; }
+    .stat-num { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 28px; font-weight: 800; fill: url(#textBlueGrad); }
+    .stat-desc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; font-weight: 500; fill: #94a3b8; }
+
+    /* Animasi Cahaya &amp; Gelombang */
+    @keyframes driftBlue {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(45px, -20px) scale(1.15); }
+    }
+    @keyframes waveMove {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-425px); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; r: 4; }
+      50% { opacity: 0.4; r: 6; }
+    }
+
+    .orb-sky1 { animation: driftBlue 8s ease-in-out infinite; }
+    .orb-sky2 { animation: driftBlue 11s ease-in-out infinite reverse; }
+    .wave-anim { animation: waveMove 6s linear infinite; }
+    .status-dot { animation: pulseDot 2s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#clipStats)">
+    <rect width="850" height="190" fill="#0c0d10" />
+
+    
+    <circle class="orb-sky1" cx="200" cy="70" r="210" fill="url(#skyGlow1)" />
+    <circle class="orb-sky2" cx="650" cy="120" r="220" fill="url(#skyGlow2)" />
+
+    
+    <circle class="status-dot" cx="42" cy="36" r="4" fill="#38bdf8" />
+    <text x="56" y="40" class="title-sm">CURRENT FOCUS &amp; HIGHLIGHTS</text>
+
+    
+    
+    <g transform="translate(42, 72)">
+      <text x="0" y="28" class="stat-num">Full-Stack Web</text>
+      <text x="0" y="50" class="stat-desc">TypeScript · React · MySQL</text>
+    </g>
+
+    
+    <line x1="330" y1="68" x2="330" y2="132" stroke="#38bdf8" stroke-opacity="0.15" stroke-width="1" />
+
+    
+    <g transform="translate(360, 72)">
+      <text x="0" y="28" class="stat-num">Visual &amp; UI</text>
+      <text x="0" y="50" class="stat-desc">Graphic Design · Illustrator</text>
+    </g>
+
+    
+    <line x1="615" y1="68" x2="615" y2="132" stroke="#38bdf8" stroke-opacity="0.15" stroke-width="1" />
+
+    
+    <g transform="translate(645, 72)">
+      <text x="0" y="28" class="stat-num">Available</text>
+      <text x="0" y="50" class="stat-desc">Freelance &amp; Open Source</text>
+    </g>
+
+    
+    <path class="wave-anim" d="M0 165 Q 106 145, 212 165 T 425 165 T 637 165 T 850 165 T 1062 165 T 1275 165 V 190 H 0 Z" fill="url(#waveGrad)" />
+  </g>
+
+  
+  <rect x="0.5" y="0.5" width="849" height="189" rx="19.5" stroke="#38bdf8" stroke-opacity="0.22" />
+</svg>
