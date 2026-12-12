@@ -1,0 +1,68 @@
+<svg width="100%" viewBox="0 0 850 185" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glowStack" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0c0d10" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clipStack">
+      <rect width="850" height="185" rx="20" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11px; font-weight: 600; fill: #71717a; letter-spacing: 4px; }
+    .pill-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; font-weight: 500; fill: #a1a1aa; }
+  </style>
+
+  <g clip-path="url(#clipStack)">
+    <rect width="850" height="185" fill="#0c0d10" />
+    <rect width="850" height="185" fill="url(#glowStack)" />
+
+    <text x="425" y="48" text-anchor="middle" class="label">STACK</text>
+
+    
+    <g transform="translate(105, 72)">
+      <rect width="100" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="50" y="20" text-anchor="middle" class="pill-text">TypeScript</text>
+    </g>
+    <g transform="translate(215, 72)">
+      <rect width="75" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="37.5" y="20" text-anchor="middle" class="pill-text">React</text>
+    </g>
+    <g transform="translate(300, 72)">
+      <rect width="85" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="42.5" y="20" text-anchor="middle" class="pill-text">Node.js</text>
+    </g>
+    <g transform="translate(395, 72)">
+      <rect width="68" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="34" y="20" text-anchor="middle" class="pill-text">Rust</text>
+    </g>
+    <g transform="translate(473, 72)">
+      <rect width="58" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="29" y="20" text-anchor="middle" class="pill-text">Go</text>
+    </g>
+    <g transform="translate(541, 72)">
+      <rect width="110" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="55" y="20" text-anchor="middle" class="pill-text">PostgreSQL</text>
+    </g>
+    <g transform="translate(661, 72)">
+      <rect width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="42" y="20" text-anchor="middle" class="pill-text">Docker</text>
+    </g>
+
+    
+    <g transform="translate(310, 116)">
+      <rect width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="38" y="20" text-anchor="middle" class="pill-text">Figma</text>
+    </g>
+    <g transform="translate(396, 116)">
+      <rect width="68" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="34" y="20" text-anchor="middle" class="pill-text">SVG</text>
+    </g>
+    <g transform="translate(474, 116)">
+      <rect width="66" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="33" y="20" text-anchor="middle" class="pill-text">CSS</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="849" height="184" rx="19.5" stroke="#ffffff" stroke-opacity="0.08" />
+</svg>
