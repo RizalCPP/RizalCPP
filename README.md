@@ -44,4 +44,7 @@
   <a href="mailto:email@anda.com">
     <img src="https://img.shields.io/badge/Email-0c0d10?style=for-the-badge&logo=gmail&logoColor=38bdf8" />
   </a>
+
+  <!-- 6. Animasi Ular Kontribusi Biru Muda -->
+  <img src="https://raw.githubusercontent.com/RizalCPP/RizalCPP/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
 </div>
