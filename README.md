@@ -29,11 +29,8 @@
   <!-- 4. Kartu Highlights Biru Muda (Pastikan file stats.svg sudah dibuat) -->
   <img src="./stats.svg?v=10" width="100%" alt="Current Focus" />
 
-  <br/><br/>
-
-<br/>
-
-  <!-- Kartu Proyek dengan Link Deploy Masing-Masing -->
+  <br/>
+  <!-- 5. Kartu Proyek dengan Link Deploy Masing-Masing -->
   <table>
     <tr>
       <td width="50%">
@@ -42,7 +39,9 @@
         </a>
       </td>
   </table>
-
+  
+  <br/>
+  
   <!-- 5. Tombol Sosial Media -->
   <a href="https://github.com/RizalCPP">
     <img src="https://img.shields.io/badge/GitHub-0c0d10?style=for-the-badge&logo=github&logoColor=38bdf8" />
