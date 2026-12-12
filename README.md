@@ -1,16 +1,42 @@
-## Hi there 👋
+<div align="center">
+  <!-- 1. Banner Utama (Atas) -->
+  <img src="./banner.svg" width="100%" alt="Banner" />
 
-<!--
-**RizalCPP/RizalCPP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <br/>
 
-Here are some ideas to get you started:
+  <!-- 2. Grid Tengah (1 Kartu Besar Kiri + 2 Kartu Kecil Kanan) -->
+  <table>
+    <tr>
+      <td width="60%" rowspan="2">
+        <img src="./about.svg" width="100%" alt="About Me" />
+      </td>
+      <td width="40%">
+        <img src="./learning.svg" width="100%" alt="Always Learning" />
+      </td>
+    </tr>
+    <tr>
+      <td width="40%">
+        <img src="./craft.svg" width="100%" alt="Craft Matters" />
+      </td>
+    </tr>
+  </table>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <!-- 3. Kartu Tech Stack -->
+  <img src="./stack.svg" width="100%" alt="Tech Stack" />
+
+  <br/><br/>
+
+  <!-- 4. Tombol Sosial Media (Bawah) -->
+  <a href="https://github.com/username">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://x.com/username">
+    <img src="https://img.shields.io/badge/X_/_Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <a href="https://t.me/username">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+  <a href="mailto:email@anda.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</div>
