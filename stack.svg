@@ -1,72 +1,42 @@
-<svg width="100%" viewBox="0 0 850 185" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <radialGradient id="glowStack" cx="50%" cy="50%" r="60%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#0c0d10" stop-opacity="0" />
-    </radialGradient>
-    <clipPath id="clipStack">
-      <rect width="850" height="185" rx="20" />
-    </clipPath>
-  </defs>
+<div align="center">
+  <!-- 1. Banner Utama (Atas) -->
+  <img src="./banner.svg?v=3" width="100%" alt="Banner" />
 
-  <style>
-    .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11px; font-weight: 600; fill: #71717a; letter-spacing: 4px; }
-    .pill-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; font-weight: 500; fill: #a1a1aa; }
-  </style>
+  <br/>
 
-  <g clip-path="url(#clipStack)">
-    <rect width="850" height="185" fill="#0c0d10" />
-    <rect width="850" height="185" fill="url(#glowStack)" />
+  <!-- 2. Grid Tengah (1 Kartu Besar Kiri + 2 Kartu Kecil Kanan) -->
+  <table>
+    <tr>
+      <td width="60%" rowspan="2">
+        <img src="./about.svg" width="100%" alt="About Me" />
+      </td>
+      <td width="40%">
+        <img src="./learning.svg" width="100%" alt="Always Learning" />
+      </td>
+    </tr>
+    <tr>
+      <td width="40%">
+        <img src="./craft.svg" width="100%" alt="Craft Matters" />
+      </td>
+    </tr>
+  </table>
 
-    <text x="425" y="48" text-anchor="middle" class="label">STACK</text>
+  <!-- 3. Kartu Tech Stack -->
+  <img src="./stack.svg?v=2" width="100%" alt="Tech Stack" />
 
-    
-    <g transform="translate(155, 72)">
-      <rect width="100" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="50" y="20" text-anchor="middle" class="pill-text">TypeScript</text>
-    </g>
-    <g transform="translate(265, 72)">
-      <rect width="98" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="49" y="20" text-anchor="middle" class="pill-text">JavaScript</text>
-    </g>
-    <g transform="translate(373, 72)">
-      <rect width="66" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="33" y="20" text-anchor="middle" class="pill-text">CSS</text>
-    </g>
-    <g transform="translate(449, 72)">
-      <rect width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="38" y="20" text-anchor="middle" class="pill-text">HTML</text>
-    </g>
-    <g transform="translate(535, 72)">
-      <rect width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="42" y="20" text-anchor="middle" class="pill-text">MySQL</text>
-    </g>
-    <g transform="translate(629, 72)">
-      <rect width="66" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="33" y="20" text-anchor="middle" class="pill-text">SQL</text>
-    </g>
+  <br/><br/>
 
-    
-    <g transform="translate(207, 116)">
-      <rect width="86" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="43" y="20" text-anchor="middle" class="pill-text">Node.js</text>
-    </g>
-    <g transform="translate(303, 116)">
-      <rect width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="38" y="20" text-anchor="middle" class="pill-text">React</text>
-    </g>
-    <g transform="translate(389, 116)">
-      <rect width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="38" y="20" text-anchor="middle" class="pill-text">Figma</text>
-    </g>
-    <g transform="translate(475, 116)">
-      <rect width="96" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="48" y="20" text-anchor="middle" class="pill-text">Illustrator</text>
-    </g>
-    <g transform="translate(581, 116)">
-      <rect width="62" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="31" y="20" text-anchor="middle" class="pill-text">Git</text>
-    </g>
-  </g>
-  <rect x="0.5" y="0.5" width="849" height="184" rx="19.5" stroke="#ffffff" stroke-opacity="0.08" />
-</svg>
+  <!-- 4. Tombol Sosial Media (Bawah) -->
+  <a href="https://github.com/RizalCPP">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://x.com/username">
+    <img src="https://img.shields.io/badge/X_/_Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <a href="https://t.me/username">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+  <a href="mailto:email@anda.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</div>
