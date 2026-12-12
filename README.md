@@ -58,4 +58,18 @@
 
   <!-- 6. Animasi Ular Kontribusi Biru Muda -->
   <img src="https://raw.githubusercontent.com/RizalCPP/RizalCPP/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+
+  <!-- Bagian Koleksi Kartu Pokemon Chibi & Stats -->
+  <table>
+    <tr>
+      <td width="38%" align="center">
+        <img src="./pokemon-card.svg" width="100%" alt="Rizalmon Chibi Card" />
+      </td>
+      <td width="62%" align="center">
+        <img src="./stats.svg" width="100%" alt="Current Focus" />
+        <br/><br/>
+        <img src="./stack.svg" width="100%" alt="Tech Stack" />
+      </td>
+    </tr>
+  </table>
 </div>
