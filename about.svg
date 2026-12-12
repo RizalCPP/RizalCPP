@@ -1,35 +1,119 @@
-<svg width="100%" viewBox="0 0 500 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="500" height="280" viewBox="0 0 500 280" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="glowRed" cx="30%" cy="40%" r="70%">
-      <stop offset="0%" stop-color="#be123c" stop-opacity="0.35" />
-      <stop offset="60%" stop-color="#4c0519" stop-opacity="0.15" />
+    
+    <radialGradient id="glowRed" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#be123c" stop-opacity="0.4" />
+      <stop offset="60%" stop-color="#881337" stop-opacity="0.18" />
       <stop offset="100%" stop-color="#0c0d10" stop-opacity="0" />
     </radialGradient>
+
+    
+    <radialGradient id="glowRose" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0c0d10" stop-opacity="0" />
+    </radialGradient>
+
+    
     <clipPath id="clipAbout">
       <rect width="500" height="280" rx="20" />
+    </clipPath>
+
+    
+    <clipPath id="typingClip">
+      <rect class="typing-mask" x="36" y="205" width="260" height="26" />
     </clipPath>
   </defs>
 
   <style>
-    .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11px; font-weight: 600; fill: #a1a1aa; letter-spacing: 3px; }
-    .heading { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 30px; font-weight: 700; fill: #ffffff; letter-spacing: -0.5px; }
-    .cursor-text { font-family: monospace; font-size: 13px; fill: #a1a1aa; }
-    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    .cursor { animation: blink 1s infinite; }
+    .label {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      fill: #a1a1aa;
+      letter-spacing: 3px;
+    }
+    .heading {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 30px;
+      font-weight: 700;
+      fill: #ffffff;
+      letter-spacing: -0.5px;
+    }
+    .cursor-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      fill: #fda4af;
+    }
+
+    /* 1. Animasi Aurora Bergerak */
+    @keyframes floatGlow1 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(35px, 20px) scale(1.12); }
+    }
+    @keyframes floatGlow2 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-30px, -25px) scale(1.15); }
+    }
+
+    /* 2. Animasi Garis Gelombang Mengalir */
+    @keyframes dashFlow {
+      0% { stroke-dashoffset: 600; }
+      100% { stroke-dashoffset: 0; }
+    }
+
+    /* 3. Animasi Teks Muncul Halus */
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* 4. Animasi Mengetik &amp; Kursor Berkedip */
+    @keyframes typing {
+      0%, 10% { width: 0px; }
+      45%, 85% { width: 245px; }
+      95%, 100% { width: 0px; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    .orb-1 { animation: floatGlow1 8s ease-in-out infinite; }
+    .orb-2 { animation: floatGlow2 10s ease-in-out infinite; }
+    .wave-line {
+      stroke-dasharray: 300 300;
+      animation: dashFlow 12s linear infinite;
+    }
+    .text-block { animation: slideUp 1s ease-out forwards; }
+    .typing-mask { animation: typing 7s steps(26, end) infinite; }
+    .cursor { animation: blink 0.9s infinite; }
   </style>
 
   <g clip-path="url(#clipAbout)">
+    
     <rect width="500" height="280" fill="#0c0d10" />
-    <rect width="500" height="280" fill="url(#glowRed)" />
-    
-    
-    <path d="M-20 220 Q 150 120, 320 200 T 550 100" stroke="#fb7185" stroke-opacity="0.12" stroke-width="1.5" fill="none" />
-    <path d="M50 -10 Q 200 150, 480 40" stroke="#fda4af" stroke-opacity="0.08" stroke-width="1" fill="none" />
 
-    <text x="36" y="105" class="label">ABOUT</text>
-    <text x="36" y="148" class="heading">Building things</text>
-    <text x="36" y="184" class="heading">that matter.</text>
-    <text x="36" y="222" class="cursor-text">&gt; open to collaborations<tspan class="cursor">_</tspan></text>
+    
+    <circle class="orb-1" cx="150" cy="110" r="210" fill="url(#glowRed)" />
+    <circle class="orb-2" cx="370" cy="210" r="190" fill="url(#glowRose)" />
+
+    
+    <path class="wave-line" d="M-20 220 Q 150 120, 320 200 T 550 100" stroke="#fb7185" stroke-opacity="0.22" stroke-width="1.5" fill="none" />
+    <path class="wave-line" d="M50 -10 Q 200 150, 480 40" stroke="#fda4af" stroke-opacity="0.14" stroke-width="1" fill="none" />
+
+    
+    <g class="text-block">
+      <text x="36" y="102" class="label">ABOUT</text>
+      <text x="36" y="146" class="heading">Building things</text>
+      <text x="36" y="182" class="heading">that matter.</text>
+
+      
+      <g clip-path="url(#typingClip)">
+        <text x="36" y="222" class="cursor-text">&gt; open to collaborations<tspan class="cursor">_</tspan></text>
+      </g>
+    </g>
   </g>
+
+  
   <rect x="0.5" y="0.5" width="499" height="279" rx="19.5" stroke="#ffffff" stroke-opacity="0.08" />
 </svg>
