@@ -31,10 +31,17 @@
 
   <br/><br/>
 
-  <!-- Kartu Featured Projects -->
-  <a href="https://github.com/RizalCPP?tab=repositories">
-    <img src="./projects.svg" width="100%" alt="Featured Projects" />
-  </a>
+<br/>
+
+  <!-- Kartu Proyek dengan Link Deploy Masing-Masing -->
+  <table>
+    <tr>
+      <td width="50%">
+        <a href="https://link-project-1.vercel.app" target="_blank">
+          <img src="./project1.svg" width="100%" alt="Project 1" />
+        </a>
+      </td>
+  </table>
 
   <!-- 5. Tombol Sosial Media -->
   <a href="https://github.com/RizalCPP">
