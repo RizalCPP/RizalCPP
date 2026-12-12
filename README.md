@@ -1,6 +1,6 @@
 <div align="center">
   <!-- 1. Banner Utama (Atas) -->
-  <img src="./banner.svg?v=2" width="100%" alt="Banner" />
+  <img src="./banner.svg?v=3" width="100%" alt="Banner" />
 
   <br/>
 
@@ -22,12 +22,12 @@
   </table>
 
   <!-- 3. Kartu Tech Stack -->
-  <img src="./stack.svg" width="100%" alt="Tech Stack" />
+  <img src="./stack.svg?v=2" width="100%" alt="Tech Stack" />
 
   <br/><br/>
 
   <!-- 4. Tombol Sosial Media (Bawah) -->
-  <a href="https://github.com/username">
+  <a href="https://github.com/RizalCPP">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://x.com/username">
