@@ -37,7 +37,7 @@
   <table>
     <tr>
       <td width="50%">
-        <a href="https://link-project-1.vercel.app" target="_blank">
+        <a href="https://garut-atlas.vercel.app" target="_blank">
           <img src="./project1.svg" width="100%" alt="Project 1" />
         </a>
       </td>
