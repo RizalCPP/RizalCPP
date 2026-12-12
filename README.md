@@ -31,6 +31,11 @@
 
   <br/><br/>
 
+  <!-- Kartu Featured Projects -->
+  <a href="https://github.com/RizalCPP?tab=repositories">
+    <img src="./projects.svg" width="100%" alt="Featured Projects" />
+  </a>
+
   <!-- 5. Tombol Sosial Media -->
   <a href="https://github.com/RizalCPP">
     <img src="https://img.shields.io/badge/GitHub-0c0d10?style=for-the-badge&logo=github&logoColor=38bdf8" />
