@@ -21,47 +21,47 @@
     <text x="425" y="48" text-anchor="middle" class="label">STACK</text>
 
     
-    <g transform="translate(105, 72)">
+    <g transform="translate(163, 72)">
       <rect width="100" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
       <text x="50" y="20" text-anchor="middle" class="pill-text">TypeScript</text>
     </g>
-    <g transform="translate(215, 72)">
-      <rect width="75" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="37.5" y="20" text-anchor="middle" class="pill-text">React</text>
+    <g transform="translate(273, 72)">
+      <rect width="98" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="49" y="20" text-anchor="middle" class="pill-text">JavaScript</text>
     </g>
-    <g transform="translate(300, 72)">
-      <rect width="85" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="42.5" y="20" text-anchor="middle" class="pill-text">Node.js</text>
-    </g>
-    <g transform="translate(395, 72)">
+    <g transform="translate(381, 72)">
       <rect width="68" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="34" y="20" text-anchor="middle" class="pill-text">Rust</text>
+      <text x="34" y="20" text-anchor="middle" class="pill-text">C++</text>
     </g>
-    <g transform="translate(473, 72)">
-      <rect width="58" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="29" y="20" text-anchor="middle" class="pill-text">Go</text>
+    <g transform="translate(459, 72)">
+      <rect width="66" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="33" y="20" text-anchor="middle" class="pill-text">CSS</text>
     </g>
-    <g transform="translate(541, 72)">
-      <rect width="110" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="55" y="20" text-anchor="middle" class="pill-text">PostgreSQL</text>
+    <g transform="translate(535, 72)">
+      <rect width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="38" y="20" text-anchor="middle" class="pill-text">HTML</text>
     </g>
-    <g transform="translate(661, 72)">
-      <rect width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="42" y="20" text-anchor="middle" class="pill-text">Docker</text>
+    <g transform="translate(621, 72)">
+      <rect width="66" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="33" y="20" text-anchor="middle" class="pill-text">SQL</text>
     </g>
 
     
-    <g transform="translate(310, 116)">
+    <g transform="translate(249, 116)">
+      <rect width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="42" y="20" text-anchor="middle" class="pill-text">MySQL</text>
+    </g>
+    <g transform="translate(343, 116)">
+      <rect width="86" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="43" y="20" text-anchor="middle" class="pill-text">Node.js</text>
+    </g>
+    <g transform="translate(439, 116)">
       <rect width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="38" y="20" text-anchor="middle" class="pill-text">Figma</text>
+      <text x="38" y="20" text-anchor="middle" class="pill-text">React</text>
     </g>
-    <g transform="translate(396, 116)">
-      <rect width="68" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="34" y="20" text-anchor="middle" class="pill-text">SVG</text>
-    </g>
-    <g transform="translate(474, 116)">
-      <rect width="66" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="33" y="20" text-anchor="middle" class="pill-text">CSS</text>
+    <g transform="translate(525, 116)">
+      <rect width="62" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="31" y="20" text-anchor="middle" class="pill-text">Git</text>
     </g>
   </g>
   <rect x="0.5" y="0.5" width="849" height="184" rx="19.5" stroke="#ffffff" stroke-opacity="0.08" />
