@@ -8,7 +8,7 @@
   <table>
     <tr>
       <td width="60%" rowspan="2">
-        <img src="./about.svg?v=2" width="100%" alt="About Me" />  
+        <img src="./about-me.svg" width="100%" alt="About Me" />  
       </td>
       <td width="40%">
         <img src="./learning.svg?v=10" width="100%" alt="Always Learning" />
