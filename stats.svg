@@ -60,7 +60,7 @@
     <text x="56" y="40" class="title-sm">CURRENT FOCUS &amp; HIGHLIGHTS</text>
 
     <g transform="translate(42, 72)">
-      <text x="0" y="28" class="stat-num">Web &amp; Development</text>
+      <text x="0" y="28" class="stat-num">Web Development </text>
       <text x="0" y="50" class="stat-desc">TypeScript · React · MySQL</text>
     </g>
 
