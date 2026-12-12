@@ -29,10 +29,6 @@
       <rect width="98" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
       <text x="49" y="20" text-anchor="middle" class="pill-text">JavaScript</text>
     </g>
-    <g transform="translate(381, 72)">
-      <rect width="68" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
-      <text x="34" y="20" text-anchor="middle" class="pill-text">C++</text>
-    </g>
     <g transform="translate(459, 72)">
       <rect width="66" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
       <text x="33" y="20" text-anchor="middle" class="pill-text">CSS</text>
