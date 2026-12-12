@@ -1,51 +1,65 @@
 <svg width="500" height="280" viewBox="0 0 500 280" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     
-    <radialGradient id="glowRed" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#be123c" stop-opacity="0.4" />
-      <stop offset="60%" stop-color="#881337" stop-opacity="0.18" />
+    <radialGradient id="glowSkyAbout" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32" />
+      <stop offset="60%" stop-color="#0284c7" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0c0d10" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowCyanAbout" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22" />
       <stop offset="100%" stop-color="#0c0d10" stop-opacity="0" />
     </radialGradient>
 
     
-    <radialGradient id="glowRose" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#0c0d10" stop-opacity="0" />
-    </radialGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#bae6fd" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
 
-    
     <clipPath id="clipAbout">
       <rect width="500" height="280" rx="20" />
     </clipPath>
 
-    
     <clipPath id="typingClip">
-      <rect class="typing-mask" x="36" y="205" width="260" height="26" />
+      <rect class="typing-mask" x="34" y="218" width="320" height="24" />
     </clipPath>
   </defs>
 
   <style>
     .label {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 600;
-      fill: #a1a1aa;
+      fill: #7dd3fc;
       letter-spacing: 3px;
     }
     .heading {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: 30px;
-      font-weight: 700;
-      fill: #ffffff;
+      font-size: 26px;
+      font-weight: 800;
+      fill: url(#nameGrad);
       letter-spacing: -0.5px;
+    }
+    .role {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      fill: #bae6fd;
+    }
+    .bio {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 12.5px;
+      fill: #94a3b8;
     }
     .cursor-text {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 13px;
-      fill: #fda4af;
+      font-size: 12px;
+      fill: #38bdf8;
     }
 
-    /* 1. Animasi Aurora Bergerak */
     @keyframes floatGlow1 {
       0%, 100% { transform: translate(0px, 0px) scale(1); }
       50% { transform: translate(35px, 20px) scale(1.12); }
@@ -54,23 +68,17 @@
       0%, 100% { transform: translate(0px, 0px) scale(1); }
       50% { transform: translate(-30px, -25px) scale(1.15); }
     }
-
-    /* 2. Animasi Garis Gelombang Mengalir */
     @keyframes dashFlow {
       0% { stroke-dashoffset: 600; }
       100% { stroke-dashoffset: 0; }
     }
-
-    /* 3. Animasi Teks Muncul Halus */
     @keyframes slideUp {
       from { opacity: 0; transform: translateY(10px); }
       to { opacity: 1; transform: translateY(0); }
     }
-
-    /* 4. Animasi Mengetik &amp; Kursor Berkedip */
     @keyframes typing {
       0%, 10% { width: 0px; }
-      45%, 85% { width: 245px; }
+      45%, 85% { width: 310px; }
       95%, 100% { width: 0px; }
     }
     @keyframes blink {
@@ -85,35 +93,39 @@
       animation: dashFlow 12s linear infinite;
     }
     .text-block { animation: slideUp 1s ease-out forwards; }
-    .typing-mask { animation: typing 7s steps(26, end) infinite; }
+    .typing-mask { animation: typing 7s steps(32, end) infinite; }
     .cursor { animation: blink 0.9s infinite; }
   </style>
 
   <g clip-path="url(#clipAbout)">
-    
     <rect width="500" height="280" fill="#0c0d10" />
 
     
-    <circle class="orb-1" cx="150" cy="110" r="210" fill="url(#glowRed)" />
-    <circle class="orb-2" cx="370" cy="210" r="190" fill="url(#glowRose)" />
+    <circle class="orb-1" cx="140" cy="95" r="210" fill="url(#glowSkyAbout)" />
+    <circle class="orb-2" cx="380" cy="215" r="190" fill="url(#glowCyanAbout)" />
 
     
-    <path class="wave-line" d="M-20 220 Q 150 120, 320 200 T 550 100" stroke="#fb7185" stroke-opacity="0.22" stroke-width="1.5" fill="none" />
-    <path class="wave-line" d="M50 -10 Q 200 150, 480 40" stroke="#fda4af" stroke-opacity="0.14" stroke-width="1" fill="none" />
+    <path class="wave-line" d="M-20 230 Q 150 130, 320 210 T 550 110" stroke="#38bdf8" stroke-opacity="0.2" stroke-width="1.5" fill="none" />
+    <path class="wave-line" d="M50 -10 Q 200 150, 480 40" stroke="#22d3ee" stroke-opacity="0.14" stroke-width="1" fill="none" />
 
     
     <g class="text-block">
-      <text x="36" y="102" class="label">ABOUT</text>
-      <text x="36" y="146" class="heading">Building things</text>
-      <text x="36" y="182" class="heading">that matter.</text>
+      <text x="34" y="48" class="label">ABOUT ME</text>
+      <text x="34" y="80" class="heading">Hi, I'm Rizal Septiazi</text>
+      <text x="34" y="102" class="role">Informatics Engineering · Institut Teknologi Garut</text>
+
+      
+      <text x="34" y="136" class="bio">Based in Garut, West Java. Passionate about bridging</text>
+      <text x="34" y="156" class="bio">clean web development with thoughtful graphic design</text>
+      <text x="34" y="176" class="bio">to craft functional and visually engaging experiences.</text>
 
       
       <g clip-path="url(#typingClip)">
-        <text x="36" y="222" class="cursor-text">&gt; open to collaborations<tspan class="cursor">_</tspan></text>
+        <text x="34" y="234" class="cursor-text">&gt; web dev &amp; graphic design enthusiast<tspan class="cursor">_</tspan></text>
       </g>
     </g>
   </g>
 
   
-  <rect x="0.5" y="0.5" width="499" height="279" rx="19.5" stroke="#ffffff" stroke-opacity="0.08" />
+  <rect x="0.5" y="0.5" width="499" height="279" rx="19.5" stroke="#38bdf8" stroke-opacity="0.22" />
 </svg>
