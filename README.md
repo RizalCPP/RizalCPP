@@ -1,6 +1,6 @@
 <div align="center">
   <!-- 1. Banner Utama (Atas) -->
-  <img src="./banner.svg" width="100%" alt="Banner" />
+  <img src="./banner.svg?v=2" width="100%" alt="Banner" />
 
   <br/>
 
