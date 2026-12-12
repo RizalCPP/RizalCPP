@@ -22,7 +22,7 @@
   </table>
 
   <!-- 3. Kartu Tech Stack -->
-  <img src="https://raw.githubusercontent.com/RizalCPP/RizalCPP/main/stack.svg?v=3" width="100%" alt="Tech Stack" />
+  <img src="https://raw.githubusercontent.com/RizalCPP/RizalCPP/main/stack.svg?v=5" width="100%" alt="Tech Stack" />
 
   <br/><br/>
 
