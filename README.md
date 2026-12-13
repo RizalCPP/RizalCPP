@@ -26,6 +26,15 @@
 
   <br/>
 
+  <!-- 5. Design & Illustration Showcase (Klik ke Behance / Dribbble / Repo Portofolio) -->
+  <a href="https://github.com/RizalCPP?tab=repositories" target="_blank">
+    <img src="./design-showcase.svg" width="100%" alt="Design & Illustration Showcase" />
+  </a>
+
+  <br/>
+  
+  <br/>
+
   <!-- 4. Kartu Highlights Biru Muda -->
   <img src="./stats1.svg?v=10" width="100%" alt="Current Focus" />
 
