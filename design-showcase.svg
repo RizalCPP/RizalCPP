@@ -1,0 +1,77 @@
+<svg width="850" height="235" viewBox="0 0 850 235" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="dsGlow1" cx="20%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0c0d10" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="dsGlow2" cx="80%" cy="80%" r="70%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#0c0d10" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clipDS">
+      <rect width="850" height="235" rx="20" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sec-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11px; font-weight: 600; fill: #7dd3fc; letter-spacing: 3.5px; }
+    .card-h { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 14px; font-weight: 700; fill: #ffffff; }
+    .card-p { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11.5px; fill: #94a3b8; }
+    @keyframes floatIcon {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .icon-float { animation: floatIcon 3.5s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#clipDS)">
+    <rect width="850" height="235" fill="#0c0d10" />
+    <rect width="850" height="235" fill="url(#dsGlow1)" />
+    <rect width="850" height="235" fill="url(#dsGlow2)" />
+
+    <text x="425" y="32" text-anchor="middle" class="sec-title">DESIGN &amp; ILLUSTRATION SHOWCASE</text>
+
+    
+    <g transform="translate(24, 50)">
+      <rect width="256" height="160" rx="16" fill="#ffffff" fill-opacity="0.025" stroke="#38bdf8" stroke-opacity="0.22" />
+      
+      <rect x="18" y="18" width="220" height="74" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.3" />
+      <circle cx="30" cy="28" r="2.5" fill="#38bdf8" />
+      <circle cx="38" cy="28" r="2.5" fill="#7dd3fc" />
+      <circle cx="46" cy="28" r="2.5" fill="#22d3ee" />
+      <rect class="icon-float" x="30" y="40" width="90" height="10" rx="5" fill="#38bdf8" fill-opacity="0.6" />
+      <rect x="30" y="56" width="140" height="7" rx="3.5" fill="#94a3b8" fill-opacity="0.35" />
+      <rect x="178" y="40" width="46" height="38" rx="6" fill="#22d3ee" fill-opacity="0.25" stroke="#22d3ee" stroke-opacity="0.5" />
+      <text x="18" y="118" class="card-h">UI/UX &amp; Web Interfaces</text>
+      <text x="18" y="138" class="card-p">Clean wireframe, prototyping &amp; responsive layout.</text>
+    </g>
+
+    
+    <g transform="translate(297, 50)">
+      <rect width="256" height="160" rx="16" fill="#ffffff" fill-opacity="0.025" stroke="#22d3ee" stroke-opacity="0.22" />
+      
+      <rect x="18" y="18" width="220" height="74" rx="10" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.3" />
+      <path class="icon-float" d="M55 72 C85 25, 165 25, 200 72" stroke="#38bdf8" stroke-width="2.5" fill="none" />
+      <line x1="55" y1="72" x2="105" y2="32" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="3 3" />
+      <circle cx="55" cy="72" r="4" fill="#ffffff" stroke="#38bdf8" stroke-width="2" />
+      <circle cx="200" cy="72" r="4" fill="#ffffff" stroke="#38bdf8" stroke-width="2" />
+      <rect x="101" y="28" width="7" height="7" fill="#22d3ee" />
+      <text x="18" y="118" class="card-h">Vector &amp; Character Art</text>
+      <text x="18" y="138" class="card-p">Custom chibi art, flat vector &amp; digital assets.</text>
+    </g>
+
+    
+    <g transform="translate(570, 50)">
+      <rect width="256" height="160" rx="16" fill="#ffffff" fill-opacity="0.025" stroke="#7dd3fc" stroke-opacity="0.22" />
+      
+      <rect x="18" y="18" width="220" height="74" rx="10" fill="#0f172a" stroke="#7dd3fc" stroke-opacity="0.3" />
+      <rect class="icon-float" x="32" y="32" width="38" height="46" rx="8" fill="#38bdf8" />
+      <rect x="78" y="32" width="38" height="46" rx="8" fill="#22d3ee" />
+      <rect class="icon-float" x="124" y="32" width="38" height="46" rx="8" fill="#7dd3fc" />
+      <rect x="170" y="32" width="52" height="46" rx="8" fill="#e0f2fe" fill-opacity="0.15" stroke="#bae6fd" stroke-opacity="0.4" />
+      <text x="18" y="118" class="card-h">Brand &amp; Visual Identity</text>
+      <text x="18" y="138" class="card-p">Logo systems, typography &amp; social media kits.</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="849" height="234" rx="19.5" stroke="#38bdf8" stroke-opacity="0.2" />
+</svg>
