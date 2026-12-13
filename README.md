@@ -64,7 +64,18 @@
   <img src="https://raw.githubusercontent.com/RizalCPP/RizalCPP/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
 
   <br/><br/>
-
-  <!-- 8. Kartu Koleksi Pokemon SSS+ -->
-  <img src="./pokemon-card.svg" width="38%" alt="Rizalmon SSS+ Card" />
+  <!-- 9. Bagian Koleksi Kartu Pokemon SSS+ Sejajar dengan Terminal & GitHub Streak -->
+  <table>
+    <tr>
+      <td width="38%" align="center">
+        <img src="./pokemon-card.svg" width="100%" alt="Rizalmon SSS+ Card" />
+      </td>
+      <td width="62%" align="center">
+        <img src="./terminal.svg" width="100%" alt="Rizal Terminal" />
+        <br/><br/>
+        <img src="https://streak-stats.demolab.com?user=RizalCPP&theme=transparent&hide_border=false&border=38bdf838&border_radius=16&ring=38bdf8&fire=22d3ee&currStreakLabel=7dd3fc&sideLabels=bae6fd&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" width="100%" alt="GitHub Streak" />
+      </td>
+    </tr>
+  </table>
+  
 </div>
