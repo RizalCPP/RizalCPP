@@ -73,7 +73,7 @@
   <img src="https://raw.githubusercontent.com/RizalCPP/RizalCPP/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
 
   <br/><br/>
-  <!-- 9. Bagian Koleksi Kartu Pokemon SSS+ Sejajar dengan Terminal & GitHub Streak -->
+<!-- 9. Bagian Koleksi Kartu Pokemon SSS+ Sejajar dengan Terminal, Streak & Spotify -->
   <table>
     <tr>
       <td width="38%" align="center">
@@ -83,8 +83,11 @@
         <img src="./terminal.svg" width="100%" alt="Rizal Terminal" />
         <br/><br/>
         <img src="https://streak-stats.demolab.com?user=RizalCPP&theme=transparent&hide_border=false&border=38bdf838&border_radius=16&ring=38bdf8&fire=22d3ee&currStreakLabel=7dd3fc&sideLabels=bae6fd&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" width="100%" alt="GitHub Streak" />
+        <br/><br/>
+        <a href="https://open.spotify.com/" target="_blank">
+          <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=df40da927z9qj4n38bod7loz4&cover_image=true&theme=novatorem&show_offline=true&background_color=0c0d10&interchange=true&bar_color=38bdf8&bar_color_cover=false" width="100%" alt="Spotify Now Playing" />
+        </a>
       </td>
     </tr>
   </table>
-  
 </div>
