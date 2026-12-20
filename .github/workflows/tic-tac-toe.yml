@@ -1,0 +1,41 @@
+name: Tic-Tac-Toe Bot
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  play:
+    if: startsWith(github.event.issue.title, 'ttt|')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run Tic-Tac-Toe Bot
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+        run: python3 scripts/ttt-bot.py
+
+      - name: Commit & Push Updated Board
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md scripts/ttt_state.txt
+          git commit -m "🎮 Update Tic-Tac-Toe board" || exit 0
+          git push
+
+      - name: Close Issue Automatically
+        uses: actions/github-script@v7
+        with:
+          script: |
+            github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed'
+            })
