@@ -19,7 +19,7 @@ jobs:
       - name: Run Tic-Tac-Toe Bot
         env:
           ISSUE_TITLE: ${{ github.event.issue.title }}
-        run: python3 scripts/ttt-bot.py
+        run: python3 .github/workflows/scripts/ttt-bot.py
 
       - name: Commit & Push Updated Board
         run: |
