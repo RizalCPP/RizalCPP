@@ -1,0 +1,172 @@
+<svg width="850" height="440" viewBox="0 0 850 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="chessGlow1" cx="25%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0c0d10" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="chessGlow2" cx="80%" cy="75%" r="60%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0c0d10" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clipChess">
+      <rect width="850" height="440" rx="20" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 11px; font-weight: 600; fill: #7dd3fc; letter-spacing: 3px; }
+    .heading { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 24px; font-weight: 800; fill: #ffffff; }
+    .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 13px; fill: #94a3b8; }
+    .coord { font-family: ui-monospace, monospace; font-size: 10px; fill: #7dd3fc; font-weight: 600; }
+    .piece-w { font-size: 26px; fill: #e0f2fe; text-anchor: middle; dominant-baseline: central; filter: drop-shadow(0 0 4px rgba(56,189,248,0.65)); }
+    .piece-b { font-size: 26px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; stroke: #38bdf8; stroke-width: 0.6; }
+    .badge-txt { font-family: ui-monospace, monospace; font-size: 11.5px; font-weight: 700; fill: #090d16; }
+    .info-lbl { font-family: ui-monospace, monospace; font-size: 11px; fill: #7dd3fc; }
+    .info-val { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+  </style>
+
+  <g clip-path="url(#clipChess)">
+    
+    <rect width="850" height="440" fill="#0c0d10" />
+    <rect width="850" height="440" fill="url(#chessGlow1)" />
+    <rect width="850" height="440" fill="url(#chessGlow2)" />
+
+    
+    <g transform="translate(46, 36)">
+      
+      <rect x="-12" y="-12" width="376" height="376" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5" />
+
+      
+      <rect x="0" y="0" width="44" height="44" fill="#1e293b" />
+      <rect x="44" y="0" width="44" height="44" fill="#0f172a" />
+      <rect x="88" y="0" width="44" height="44" fill="#1e293b" />
+      <rect x="132" y="0" width="44" height="44" fill="#0f172a" />
+      <rect x="176" y="0" width="44" height="44" fill="#1e293b" />
+      <rect x="220" y="0" width="44" height="44" fill="#0f172a" />
+      <rect x="264" y="0" width="44" height="44" fill="#1e293b" />
+      <rect x="308" y="0" width="44" height="44" fill="#0f172a" />
+
+      
+      <rect x="0" y="44" width="44" height="44" fill="#0f172a" />
+      <rect x="44" y="44" width="44" height="44" fill="#1e293b" />
+      <rect x="88" y="44" width="44" height="44" fill="#0f172a" />
+      <rect x="132" y="44" width="44" height="44" fill="#1e293b" />
+      <rect x="176" y="44" width="44" height="44" fill="#0f172a" />
+      <rect x="220" y="44" width="44" height="44" fill="#1e293b" />
+      <rect x="264" y="44" width="44" height="44" fill="#0f172a" />
+      <rect x="308" y="44" width="44" height="44" fill="#1e293b" />
+
+      
+      <rect x="0" y="88" width="44" height="44" fill="#1e293b" />
+      <rect x="44" y="88" width="44" height="44" fill="#0f172a" />
+      <rect x="88" y="88" width="44" height="44" fill="#1e293b" />
+      <rect x="132" y="88" width="44" height="44" fill="#0f172a" />
+      <rect x="176" y="88" width="44" height="44" fill="#1e293b" />
+      <rect x="220" y="88" width="44" height="44" fill="#0f172a" />
+      <rect x="264" y="88" width="44" height="44" fill="#1e293b" />
+      <rect x="308" y="88" width="44" height="44" fill="#0f172a" />
+
+      
+      <rect x="0" y="132" width="44" height="44" fill="#0f172a" />
+      <rect x="44" y="132" width="44" height="44" fill="#1e293b" />
+      <rect x="88" y="132" width="44" height="44" fill="#0f172a" />
+      <rect x="132" y="132" width="44" height="44" fill="#1e293b" />
+      <rect x="176" y="132" width="44" height="44" fill="#0f172a" />
+      <rect x="220" y="132" width="44" height="44" fill="#1e293b" />
+      <rect x="264" y="132" width="44" height="44" fill="#0f172a" />
+      <rect x="308" y="132" width="44" height="44" fill="#1e293b" />
+
+      
+      <rect x="0" y="176" width="44" height="44" fill="#1e293b" />
+      <rect x="44" y="176" width="44" height="44" fill="#0f172a" />
+      <rect x="88" y="176" width="44" height="44" fill="#1e293b" />
+      <rect x="132" y="176" width="44" height="44" fill="#0f172a" />
+      <rect x="176" y="176" width="44" height="44" fill="#0284c7" fill-opacity="0.45" />
+      <rect x="220" y="176" width="44" height="44" fill="#0f172a" />
+      <rect x="264" y="176" width="44" height="44" fill="#1e293b" />
+      <rect x="308" y="176" width="44" height="44" fill="#0f172a" />
+
+      
+      <rect x="0" y="220" width="44" height="44" fill="#0f172a" />
+      <rect x="44" y="220" width="44" height="44" fill="#1e293b" />
+      <rect x="88" y="220" width="44" height="44" fill="#0f172a" />
+      <rect x="132" y="220" width="44" height="44" fill="#1e293b" />
+      <rect x="176" y="220" width="44" height="44" fill="#0f172a" />
+      <rect x="220" y="220" width="44" height="44" fill="#1e293b" />
+      <rect x="264" y="220" width="44" height="44" fill="#0f172a" />
+      <rect x="308" y="220" width="44" height="44" fill="#1e293b" />
+
+      
+      <rect x="0" y="264" width="44" height="44" fill="#1e293b" />
+      <rect x="44" y="264" width="44" height="44" fill="#0f172a" />
+      <rect x="88" y="264" width="44" height="44" fill="#1e293b" />
+      <rect x="132" y="264" width="44" height="44" fill="#0f172a" />
+      <rect x="176" y="264" width="44" height="44" fill="#38bdf8" fill-opacity="0.22" />
+      <rect x="220" y="264" width="44" height="44" fill="#0f172a" />
+      <rect x="264" y="264" width="44" height="44" fill="#1e293b" />
+      <rect x="308" y="264" width="44" height="44" fill="#0f172a" />
+
+      
+      <rect x="0" y="308" width="44" height="44" fill="#0f172a" />
+      <rect x="44" y="308" width="44" height="44" fill="#1e293b" />
+      <rect x="88" y="308" width="44" height="44" fill="#0f172a" />
+      <rect x="132" y="308" width="44" height="44" fill="#1e293b" />
+      <rect x="176" y="308" width="44" height="44" fill="#0f172a" />
+      <rect x="220" y="308" width="44" height="44" fill="#1e293b" />
+      <rect x="264" y="308" width="44" height="44" fill="#0f172a" />
+      <rect x="308" y="308" width="44" height="44" fill="#1e293b" />
+
+      
+      <text x="22" y="22" class="piece-b">♜</text><text x="66" y="22" class="piece-b">♞</text><text x="110" y="22" class="piece-b">♝</text><text x="154" y="22" class="piece-b">♛</text>
+      <text x="198" y="22" class="piece-b">♚</text><text x="242" y="22" class="piece-b">♝</text><text x="286" y="22" class="piece-b">♞</text><text x="330" y="22" class="piece-b">♜</text>
+      <text x="22" y="66" class="piece-b">♟</text><text x="66" y="66" class="piece-b">♟</text><text x="110" y="66" class="piece-b">♟</text><text x="154" y="66" class="piece-b">♟</text>
+      <text x="198" y="66" class="piece-b">♟</text><text x="242" y="66" class="piece-b">♟</text><text x="286" y="66" class="piece-b">♟</text><text x="330" y="66" class="piece-b">♟</text>
+
+      
+      <text x="198" y="198" class="piece-w">♙</text>
+      <text x="22" y="286" class="piece-w">♙</text><text x="66" y="286" class="piece-w">♙</text><text x="110" y="286" class="piece-w">♙</text><text x="154" y="286" class="piece-w">♙</text>
+      <text x="242" y="286" class="piece-w">♙</text><text x="286" y="286" class="piece-w">♙</text><text x="330" y="286" class="piece-w">♙</text>
+      <text x="22" y="330" class="piece-w">♖</text><text x="66" y="330" class="piece-w">♘</text><text x="110" y="330" class="piece-w">♗</text><text x="154" y="330" class="piece-w">♕</text>
+      <text x="198" y="330" class="piece-w">♔</text><text x="242" y="330" class="piece-w">♗</text><text x="286" y="330" class="piece-w">♘</text><text x="330" y="330" class="piece-w">♖</text>
+
+      
+      <text x="22" y="368" text-anchor="middle" class="coord">a</text><text x="66" y="368" text-anchor="middle" class="coord">b</text>
+      <text x="110" y="368" text-anchor="middle" class="coord">c</text><text x="154" y="368" text-anchor="middle" class="coord">d</text>
+      <text x="198" y="368" text-anchor="middle" class="coord">e</text><text x="242" y="368" text-anchor="middle" class="coord">f</text>
+      <text x="286" y="368" text-anchor="middle" class="coord">g</text><text x="330" y="368" text-anchor="middle" class="coord">h</text>
+
+      
+      <text x="-20" y="25" text-anchor="middle" class="coord">8</text><text x="-20" y="69" text-anchor="middle" class="coord">7</text>
+      <text x="-20" y="113" text-anchor="middle" class="coord">6</text><text x="-20" y="157" text-anchor="middle" class="coord">5</text>
+      <text x="-20" y="201" text-anchor="middle" class="coord">4</text><text x="-20" y="245" text-anchor="middle" class="coord">3</text>
+      <text x="-20" y="289" text-anchor="middle" class="coord">2</text><text x="-20" y="333" text-anchor="middle" class="coord">1</text>
+    </g>
+
+    
+    <g transform="translate(450, 56)">
+      <text x="0" y="0" class="title">INTERACTIVE PROFILE GAME</text>
+      <text x="0" y="34" class="heading">Community Chess ♟️</text>
+      <text x="0" y="62" class="sub">Main catur bareng pengunjung profil GitHub.</text>
+      <text x="0" y="82" class="sub">Setiap langkah diproses otomatis via GitHub Issues.</text>
+
+      
+      <rect x="0" y="112" width="350" height="76" rx="14" fill="#ffffff" fill-opacity="0.03" stroke="#38bdf8" stroke-opacity="0.22" />
+      <text x="20" y="138" class="info-lbl">GILIRAN SAAT INI</text>
+      <text x="20" y="164" class="info-val">⚫ Hitam (Menunggu Langkahmu)</text>
+
+      <text x="225" y="138" class="info-lbl">LANGKAH TERAKHIR</text>
+      <text x="225" y="164" class="info-val">1. e2 → e4</text>
+
+      
+      <rect x="0" y="206" width="350" height="76" rx="14" fill="#ffffff" fill-opacity="0.025" stroke="#22d3ee" stroke-opacity="0.18" />
+      <text x="20" y="232" class="info-lbl">CARA BERMAIN</text>
+      <text x="20" y="254" class="sub">Klik kartu ini untuk membuka Issue baru dengan judul</text>
+      <text x="20" y="271" class="coord">chess|move|e7e5  (contoh langkah Hitam)</text>
+
+      
+      <rect x="0" y="302" width="210" height="40" rx="10" fill="#38bdf8" />
+      <text x="105" y="326" text-anchor="middle" class="badge-txt">▶  KIRIM LANGKAHMU</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="849" height="439" rx="19.5" stroke="#38bdf8" stroke-opacity="0.22" />
+</svg>
