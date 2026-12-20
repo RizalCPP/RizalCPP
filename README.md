@@ -97,8 +97,28 @@
 
   <br/><br/>
 
-  <!-- 11. Game Catur Interaktif Tema Biru Muda -->
-  <a href="https://github.com/RizalCPP/RizalCPP/issues/new?title=chess|move|e7e5&body=Saya+ingin+melangkah+pion+Hitam+e7+ke+e5!" target="_blank">
-    <img src="./chess-board.svg" width="100%" alt="Community Chess Game" />
-  </a>
+  <!-- 11. Game Tic-Tac-Toe Interaktif (Sekali Klik Lawan Bot) -->
+  <h3>🎮 Tic-Tac-Toe vs Bot</h3>
+  <p>Klik salah satu kotak kosong di bawah untuk melangkah — Bot akan membalas otomatis!</p>
+  <!--START_SECTION:tictactoe-->
+  <table>
+    <tr>
+      <td align="center"><a href="https://github.com/RizalCPP/RizalCPP/issues/new?title=ttt|play|0&body=Klik+Submit+new+issue+untuk+jalan+di+kotak+1!"><img src="https://img.shields.io/badge/1-0f172a?style=for-the-badge" width="90" alt="1" /></a></td>
+      <td align="center"><a href="https://github.com/RizalCPP/RizalCPP/issues/new?title=ttt|play|1&body=Klik+Submit+new+issue+untuk+jalan+di+kotak+2!"><img src="https://img.shields.io/badge/2-0f172a?style=for-the-badge" width="90" alt="2" /></a></td>
+      <td align="center"><a href="https://github.com/RizalCPP/RizalCPP/issues/new?title=ttt|play|2&body=Klik+Submit+new+issue+untuk+jalan+di+kotak+3!"><img src="https://img.shields.io/badge/3-0f172a?style=for-the-badge" width="90" alt="3" /></a></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/RizalCPP/RizalCPP/issues/new?title=ttt|play|3&body=Klik+Submit+new+issue+untuk+jalan+di+kotak+4!"><img src="https://img.shields.io/badge/4-0f172a?style=for-the-badge" width="90" alt="4" /></a></td>
+      <td align="center"><a href="https://github.com/RizalCPP/RizalCPP/issues/new?title=ttt|play|4&body=Klik+Submit+new+issue+untuk+jalan+di+kotak+5!"><img src="https://img.shields.io/badge/5-0f172a?style=for-the-badge" width="90" alt="5" /></a></td>
+      <td align="center"><a href="https://github.com/RizalCPP/RizalCPP/issues/new?title=ttt|play|5&body=Klik+Submit+new+issue+untuk+jalan+di+kotak+6!"><img src="https://img.shields.io/badge/6-0f172a?style=for-the-badge" width="90" alt="6" /></a></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/RizalCPP/RizalCPP/issues/new?title=ttt|play|6&body=Klik+Submit+new+issue+untuk+jalan+di+kotak+7!"><img src="https://img.shields.io/badge/7-0f172a?style=for-the-badge" width="90" alt="7" /></a></td>
+      <td align="center"><a href="https://github.com/RizalCPP/RizalCPP/issues/new?title=ttt|play|7&body=Klik+Submit+new+issue+untuk+jalan+di+kotak+8!"><img src="https://img.shields.io/badge/8-0f172a?style=for-the-badge" width="90" alt="8" /></a></td>
+      <td align="center"><a href="https://github.com/RizalCPP/RizalCPP/issues/new?title=ttt|play|8&body=Klik+Submit+new+issue+untuk+jalan+di+kotak+9!"><img src="https://img.shields.io/badge/9-0f172a?style=for-the-badge" width="90" alt="9" /></a></td>
+    </tr>
+  </table>
+  <p><strong>Status:</strong> Giliranmu (<strong>X</strong>)! Klik salah satu kotak angka di atas.</p>
+  <a href="https://github.com/RizalCPP/RizalCPP/issues/new?title=ttt|reset&body=Klik+Submit+untuk+mulai+game+baru!"><img src="https://img.shields.io/badge/RESET_GAME-0c0d10?style=for-the-badge&color=22d3ee" alt="Reset Game" /></a>
+  <!--END_SECTION:tictactoe-->
 </div>
