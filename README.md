@@ -26,21 +26,19 @@
 
   <br/>
 
-  <!-- 5. Design & Illustration Showcase (Klik ke Behance / Dribbble / Repo Portofolio) -->
+  <!-- 4. Design & Illustration Showcase (Klik ke Behance / Dribbble / Repo Portofolio) -->
   <a href="https://github.com/RizalCPP?tab=repositories" target="_blank">
     <img src="./design-showcase.svg" width="100%" alt="Design & Illustration Showcase" />
   </a>
 
-  <br/>
-  
-  <br/>
+  <br/><br/>
 
-  <!-- 4. Kartu Highlights Biru Muda -->
+  <!-- 5. Kartu Highlights Biru Muda -->
   <img src="./stats1.svg?v=10" width="100%" alt="Current Focus" />
 
   <br/>
 
-  <!-- 5. Kartu Proyek dengan Link Deploy -->
+  <!-- 6. Kartu Proyek dengan Link Deploy -->
   <table>
     <tr>
       <td width="50%">
@@ -53,7 +51,7 @@
   
   <br/>
   
-  <!-- 6. Tombol Sosial Media -->
+  <!-- 7. Tombol Sosial Media -->
   <a href="https://github.com/RizalCPP">
     <img src="https://img.shields.io/badge/GitHub-0c0d10?style=for-the-badge&logo=github&logoColor=38bdf8" />
   </a>
@@ -69,11 +67,12 @@
 
   <br/><br/>
 
-  <!-- 7. Animasi Ular Kontribusi Biru Muda -->
+  <!-- 8. Animasi Ular Kontribusi Biru Muda -->
   <img src="https://raw.githubusercontent.com/RizalCPP/RizalCPP/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
 
   <br/><br/>
-<!-- 9. Bagian Koleksi Kartu Pokemon SSS+ Sejajar dengan Terminal, Streak & Spotify -->
+
+  <!-- 9. Bagian Koleksi Kartu Pokemon SSS+ Sejajar dengan Terminal, Streak & Spotify -->
   <table>
     <tr>
       <td width="38%" align="center">
@@ -91,6 +90,15 @@
     </tr>
   </table>
 
-  <!-- 3D Isometric Contribution Graph (Tema Malam / Gelap) -->
+  <br/>
+
+  <!-- 10. 3D Isometric Contribution Graph (Tema Malam / Gelap) -->
   <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D Contribution Graph" />
+
+  <br/><br/>
+
+  <!-- 11. Game Catur Interaktif Tema Biru Muda -->
+  <a href="https://github.com/RizalCPP/RizalCPP/issues/new?title=chess|move|e7e5&body=Saya+ingin+melangkah+pion+Hitam+e7+ke+e5!" target="_blank">
+    <img src="./chess-board.svg" width="100%" alt="Community Chess Game" />
+  </a>
 </div>
