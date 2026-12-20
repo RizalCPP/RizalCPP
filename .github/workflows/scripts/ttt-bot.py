@@ -4,7 +4,7 @@ import random
 
 # Posisi awal papan (9 kotak kosong)
 README_PATH = "README.md"
-STATE_FILE = "scripts/ttt_state.txt"
+STATE_FILE = ".github/workflows/scripts/ttt_state.txt"
 
 WIN_COMBOS = [
     (0, 1, 2), (3, 4, 5), (6, 7, 8), # Baris
@@ -21,6 +21,7 @@ def load_state():
     return ["-"] * 9
 
 def save_state(board):
+    os.makedirs(os.path.dirname(STATE_FILE), exist_ok=True)
     with open(STATE_FILE, "w") as f:
         f.write("".join(board))
 
