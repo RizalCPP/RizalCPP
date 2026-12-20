@@ -4,7 +4,7 @@ import random
 
 # Posisi awal papan (9 kotak kosong)
 README_PATH = "README.md"
-STATE_FILE = ".github/workflows/scripts/ttt_state.txt"
+STATE_FILE = "ttt_state.txt"
 
 WIN_COMBOS = [
     (0, 1, 2), (3, 4, 5), (6, 7, 8), # Baris
